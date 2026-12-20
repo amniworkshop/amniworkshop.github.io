@@ -266,6 +266,37 @@ footer {
 footer strong { color: var(--ink); }
 footer p { margin: 6px 0 0; }
 
+.doc {
+  width: min(760px, calc(100% - 36px));
+  margin: 0 auto;
+  padding: 56px 0 72px;
+}
+.doc h1 { font-size: clamp(36px, 5vw, 54px); max-width: none; }
+.doc h2 {
+  font-size: clamp(24px, 3vw, 30px);
+  margin-top: 48px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+}
+.doc h3 { font-size: 20px; letter-spacing: -0.02em; margin-top: 28px; }
+.doc p, .doc ul { margin: 14px 0 0; }
+.doc ul { padding-left: 22px; }
+.doc li { padding: 3px 0; }
+.doc li::marker { color: var(--peridot); }
+.doc strong { color: var(--ink); }
+.doc a { text-decoration: underline; text-underline-offset: 3px; }
+.doc .updated { color: var(--muted); font-size: 15px; margin-top: 12px; }
+.doc .summary {
+  margin-top: 28px;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--peridot);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 18px;
+}
+.footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
+
 @media (max-width: 860px) {
   .hero, .project, .project.reverse { grid-template-columns: 1fr; }
   .project.reverse .shot { order: 0; }
