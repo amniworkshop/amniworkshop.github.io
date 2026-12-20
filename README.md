@@ -4,6 +4,15 @@ Website for [amniworkshop.com](https://amniworkshop.com).
 
 This repo is the workshop homepage. It currently lists the published projects and links out to each one.
 
+## Projects
+
+| Project | App | About |
+|---|---|---|
+| Label Lab | [/phomemo-m02-label-lab/app/](https://amniworkshop.github.io/phomemo-m02-label-lab/app/) (browser), plus desktop downloads | [Project site](https://amniworkshop.github.io/phomemo-m02-label-lab/) · [Repo](https://github.com/amniworkshop/phomemo-m02-label-lab) |
+| Merry Labelmaker | [/merry-labelmaker/app/](https://amniworkshop.github.io/merry-labelmaker/app/) (browser) | [Project site](https://amniworkshop.github.io/merry-labelmaker/) · [Repo](https://github.com/amniworkshop/merry-labelmaker) |
+
+Each project publishes its own site from its own repo. When a project changes what it stores or sends, update its section in `privacy.html` too.
+
 ## Local preview
 
 Open `index.html` in a browser, or serve the folder:
