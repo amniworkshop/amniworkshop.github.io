@@ -1,4 +1,4 @@
-# Amni Workshop
+# AMNI Workshop
 
 Website for [amniworkshop.com](https://amniworkshop.com).
 
